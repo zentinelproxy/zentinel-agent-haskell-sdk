@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://zentinelproxy.io">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zentinelproxy/design/main/marks/banner/zentinel-agent-haskell-sdk-banner-on-dark.svg">
-      <img alt="Zentinel Haskell agent SDK" src="https://raw.githubusercontent.com/zentinelproxy/design/main/marks/banner/zentinel-agent-haskell-sdk-banner-on-light.svg" height="64">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zentinelproxy/design/main/marks/readme/zentinel-agent-haskell-sdk-dark.webp">
+      <img alt="Zentinel Haskell agent SDK: Write Zentinel agents in Haskell." src="https://raw.githubusercontent.com/zentinelproxy/design/main/marks/readme/zentinel-agent-haskell-sdk-light.webp">
     </picture>
   </a>
 </p>
